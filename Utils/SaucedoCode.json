@@ -1,0 +1,17 @@
+[{
+"userID":"standard_user",
+"password":"secret_sauce",
+"productName":"Sauce Labs Backpack"
+},
+
+{
+"userID":"standard_user",
+"password":"secret_sauce",
+"productName":"Sauce Labs Bike Light"
+},
+
+{
+"userID":"standard_user",
+"password":"secret_sauce",
+"productName":"Sauce Labs Bolt T-Shirt"
+}]

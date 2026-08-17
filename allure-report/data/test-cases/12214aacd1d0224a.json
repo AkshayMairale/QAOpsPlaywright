@@ -1,0 +1,480 @@
+{
+  "uid" : "12214aacd1d0224a",
+  "name" : "Client App login",
+  "fullName" : "AAMMNN.spec.js:3:5",
+  "historyId" : "6946ee5f93f5c0711deaebdf393c259c:d41d8cd98f00b204e9800998ecf8427e",
+  "time" : {
+    "start" : 1785927898888,
+    "stop" : 1785927906176,
+    "duration" : 7288
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "newBroken" : false,
+  "newPassed" : false,
+  "retriesCount" : 4,
+  "retriesStatusChange" : false,
+  "beforeStages" : [ ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "Before Hooks",
+      "time" : {
+        "start" : 1785927898913,
+        "stop" : 1785927902342,
+        "duration" : 3429
+      },
+      "status" : "passed",
+      "steps" : [ {
+        "name" : "Fixture \"browser\"",
+        "time" : {
+          "start" : 1785927898964,
+          "stop" : 1785927901047,
+          "duration" : 2083
+        },
+        "status" : "passed",
+        "steps" : [ {
+          "name" : "Launch browser",
+          "time" : {
+            "start" : 1785927898990,
+            "stop" : 1785927901044,
+            "duration" : 2054
+          },
+          "status" : "passed",
+          "steps" : [ ],
+          "attachments" : [ ],
+          "parameters" : [ ],
+          "shouldDisplayMessage" : false,
+          "attachmentsCount" : 0,
+          "hasContent" : false,
+          "stepsCount" : 0
+        } ],
+        "attachments" : [ ],
+        "parameters" : [ ],
+        "shouldDisplayMessage" : false,
+        "attachmentsCount" : 0,
+        "hasContent" : true,
+        "stepsCount" : 1
+      }, {
+        "name" : "Fixture \"context\"",
+        "time" : {
+          "start" : 1785927901051,
+          "stop" : 1785927901099,
+          "duration" : 48
+        },
+        "status" : "passed",
+        "steps" : [ {
+          "name" : "Create context",
+          "time" : {
+            "start" : 1785927901062,
+            "stop" : 1785927901084,
+            "duration" : 22
+          },
+          "status" : "passed",
+          "steps" : [ ],
+          "attachments" : [ ],
+          "parameters" : [ ],
+          "shouldDisplayMessage" : false,
+          "attachmentsCount" : 0,
+          "hasContent" : false,
+          "stepsCount" : 0
+        } ],
+        "attachments" : [ ],
+        "parameters" : [ ],
+        "shouldDisplayMessage" : false,
+        "attachmentsCount" : 0,
+        "hasContent" : true,
+        "stepsCount" : 1
+      }, {
+        "name" : "Fixture \"page\"",
+        "time" : {
+          "start" : 1785927901101,
+          "stop" : 1785927902342,
+          "duration" : 1241
+        },
+        "status" : "passed",
+        "steps" : [ {
+          "name" : "Create page",
+          "time" : {
+            "start" : 1785927901109,
+            "stop" : 1785927902342,
+            "duration" : 1233
+          },
+          "status" : "passed",
+          "steps" : [ ],
+          "attachments" : [ ],
+          "parameters" : [ ],
+          "shouldDisplayMessage" : false,
+          "attachmentsCount" : 0,
+          "hasContent" : false,
+          "stepsCount" : 0
+        } ],
+        "attachments" : [ ],
+        "parameters" : [ ],
+        "shouldDisplayMessage" : false,
+        "attachmentsCount" : 0,
+        "hasContent" : true,
+        "stepsCount" : 1
+      } ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "hasContent" : true,
+      "stepsCount" : 6
+    }, {
+      "name" : "Navigate to \"/client/\"",
+      "time" : {
+        "start" : 1785927902360,
+        "stop" : 1785927904039,
+        "duration" : 1679
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "hasContent" : false,
+      "stepsCount" : 0
+    }, {
+      "name" : "Fill \"anshika@gmail.com\" locator('#userEmail')",
+      "time" : {
+        "start" : 1785927904059,
+        "stop" : 1785927904225,
+        "duration" : 166
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "hasContent" : false,
+      "stepsCount" : 0
+    }, {
+      "name" : "Fill \"San@1234\" locator('#userPassword')",
+      "time" : {
+        "start" : 1785927904232,
+        "stop" : 1785927904323,
+        "duration" : 91
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "hasContent" : false,
+      "stepsCount" : 0
+    }, {
+      "name" : "Click locator('input[value=\\'Login\\']')",
+      "time" : {
+        "start" : 1785927904330,
+        "stop" : 1785927904507,
+        "duration" : 177
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "hasContent" : false,
+      "stepsCount" : 0
+    }, {
+      "name" : "Wait for load state \"networkidle\"",
+      "time" : {
+        "start" : 1785927904517,
+        "stop" : 1785927905645,
+        "duration" : 1128
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "hasContent" : false,
+      "stepsCount" : 0
+    }, {
+      "name" : "Wait for selector locator('.card-body b').first()",
+      "time" : {
+        "start" : 1785927905654,
+        "stop" : 1785927905707,
+        "duration" : 53
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "hasContent" : false,
+      "stepsCount" : 0
+    }, {
+      "name" : "Evaluate locator('.card-body b')",
+      "time" : {
+        "start" : 1785927905714,
+        "stop" : 1785927905802,
+        "duration" : 88
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "hasContent" : false,
+      "stepsCount" : 0
+    }, {
+      "name" : "Query count locator('.card-body')",
+      "time" : {
+        "start" : 1785927905808,
+        "stop" : 1785927905833,
+        "duration" : 25
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "hasContent" : false,
+      "stepsCount" : 0
+    }, {
+      "name" : "Evaluate locator('.card-body').first().locator('b')",
+      "time" : {
+        "start" : 1785927905839,
+        "stop" : 1785927905872,
+        "duration" : 33
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "hasContent" : false,
+      "stepsCount" : 0
+    }, {
+      "name" : "Evaluate locator('.card-body').nth(1).locator('b')",
+      "time" : {
+        "start" : 1785927905874,
+        "stop" : 1785927905908,
+        "duration" : 34
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "hasContent" : false,
+      "stepsCount" : 0
+    }, {
+      "name" : "Click locator('.card-body').nth(1).locator('//*[text()=\" Add To Cart\"]')",
+      "time" : {
+        "start" : 1785927905919,
+        "stop" : 1785927906087,
+        "duration" : 168
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "hasContent" : false,
+      "stepsCount" : 0
+    }, {
+      "name" : "screenshot",
+      "time" : {
+        "start" : 1785927909289,
+        "stop" : 1785927909289,
+        "duration" : 0
+      },
+      "status" : "unknown",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "8bcfd932f1f72e62",
+        "name" : "screenshot",
+        "source" : "8bcfd932f1f72e62.png",
+        "type" : "image/png",
+        "size" : 219295
+      } ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 1,
+      "hasContent" : true,
+      "stepsCount" : 0
+    }, {
+      "name" : "trace",
+      "time" : {
+        "start" : 1785927909299,
+        "stop" : 1785927909299,
+        "duration" : 0
+      },
+      "status" : "unknown",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "d1348858191e8c0f",
+        "name" : "trace",
+        "source" : "d1348858191e8c0f.zip",
+        "type" : "application/vnd.allure.playwright-trace",
+        "size" : 5445368
+      } ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 1,
+      "hasContent" : true,
+      "stepsCount" : 0
+    }, {
+      "name" : "After Hooks",
+      "time" : {
+        "start" : 1785927906088,
+        "stop" : 1785927908368,
+        "duration" : 2280
+      },
+      "status" : "passed",
+      "steps" : [ {
+        "name" : "Fixture \"page\"",
+        "time" : {
+          "start" : 1785927906426,
+          "stop" : 1785927906428,
+          "duration" : 2
+        },
+        "status" : "passed",
+        "steps" : [ ],
+        "attachments" : [ ],
+        "parameters" : [ ],
+        "shouldDisplayMessage" : false,
+        "attachmentsCount" : 0,
+        "hasContent" : false,
+        "stepsCount" : 0
+      }, {
+        "name" : "Fixture \"context\"",
+        "time" : {
+          "start" : 1785927906429,
+          "stop" : 1785927908336,
+          "duration" : 1907
+        },
+        "status" : "passed",
+        "steps" : [ {
+          "name" : "Close context",
+          "time" : {
+            "start" : 1785927908265,
+            "stop" : 1785927908335,
+            "duration" : 70
+          },
+          "status" : "passed",
+          "steps" : [ ],
+          "attachments" : [ ],
+          "parameters" : [ ],
+          "shouldDisplayMessage" : false,
+          "attachmentsCount" : 0,
+          "hasContent" : false,
+          "stepsCount" : 0
+        } ],
+        "attachments" : [ ],
+        "parameters" : [ ],
+        "shouldDisplayMessage" : false,
+        "attachmentsCount" : 0,
+        "hasContent" : true,
+        "stepsCount" : 1
+      } ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "hasContent" : true,
+      "stepsCount" : 3
+    } ],
+    "attachments" : [ {
+      "uid" : "ad1bf76d7ffba10f",
+      "name" : "stdout",
+      "source" : "ad1bf76d7ffba10f.txt",
+      "type" : "text/plain",
+      "size" : 145
+    } ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 3,
+    "hasContent" : true,
+    "stepsCount" : 24
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "language",
+    "value" : "javascript"
+  }, {
+    "name" : "framework",
+    "value" : "playwright"
+  }, {
+    "name" : "package",
+    "value" : "playwrightautomationudemy.AAMMNN.spec.js"
+  }, {
+    "name" : "_fallbackTestCaseId",
+    "value" : "5b0b945f018202836bb594b4a57307b9"
+  }, {
+    "name" : "titlePath",
+    "value" : " >  > AAMMNN.spec.js"
+  }, {
+    "name" : "host",
+    "value" : "PGMUMITLWIN306"
+  }, {
+    "name" : "thread",
+    "value" : "pid-34508-worker-0"
+  }, {
+    "name" : "suite",
+    "value" : "AAMMNN.spec.js"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ {
+      "uid" : "e363c4c53a3b2ae8",
+      "status" : "passed",
+      "time" : {
+        "start" : 1785927769313,
+        "stop" : 1785927777306,
+        "duration" : 7993
+      }
+    }, {
+      "uid" : "eddf474ee2bebddc",
+      "status" : "passed",
+      "time" : {
+        "start" : 1785927736413,
+        "stop" : 1785927747124,
+        "duration" : 10711
+      }
+    }, {
+      "uid" : "a37f8074acfb20ba",
+      "status" : "passed",
+      "time" : {
+        "start" : 1785927621851,
+        "stop" : 1785928308413,
+        "duration" : 686562
+      }
+    }, {
+      "uid" : "6b55025b5f238e7",
+      "status" : "passed",
+      "time" : {
+        "start" : 1785927480899,
+        "stop" : 1785927492746,
+        "duration" : 11847
+      }
+    } ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "12214aacd1d0224a.json",
+  "parameterValues" : [ ]
+}

@@ -1,0 +1,279 @@
+{
+  "uid" : "65ab9b99a88843b1",
+  "name" : "Order Confirmation",
+  "fullName" : "newTask.spec.js:5:1",
+  "historyId" : "e9d99cd22097251d4e940b46fb00286e:d41d8cd98f00b204e9800998ecf8427e",
+  "time" : {
+    "start" : 1785928760076,
+    "stop" : 1785928770563,
+    "duration" : 10487
+  },
+  "status" : "failed",
+  "statusMessage" : "Error: locator.textContent: Target page, context or browser has been closed\nCall log:\n  - waiting for locator('//*[text()=\"Swag Labs\"]').first()\n",
+  "statusTrace" : "Error: locator.textContent: Target page, context or browser has been closed\nCall log:\n  - waiting for locator('//*[text()=\"Swag Labs\"]').first()\n\n    at D:\\PlaywrightAutomationUdemy\\tests\\newTask.spec.js:10:79",
+  "flaky" : false,
+  "newFailed" : false,
+  "newBroken" : false,
+  "newPassed" : false,
+  "retriesCount" : 0,
+  "retriesStatusChange" : false,
+  "beforeStages" : [ ],
+  "testStage" : {
+    "status" : "failed",
+    "statusMessage" : "Error: locator.textContent: Target page, context or browser has been closed\nCall log:\n  - waiting for locator('//*[text()=\"Swag Labs\"]').first()\n",
+    "statusTrace" : "Error: locator.textContent: Target page, context or browser has been closed\nCall log:\n  - waiting for locator('//*[text()=\"Swag Labs\"]').first()\n\n    at D:\\PlaywrightAutomationUdemy\\tests\\newTask.spec.js:10:79",
+    "steps" : [ {
+      "name" : "Before Hooks",
+      "time" : {
+        "start" : 1785928760087,
+        "stop" : 1785928762623,
+        "duration" : 2536
+      },
+      "status" : "passed",
+      "steps" : [ {
+        "name" : "Fixture \"browser\"",
+        "time" : {
+          "start" : 1785928760101,
+          "stop" : 1785928761467,
+          "duration" : 1366
+        },
+        "status" : "passed",
+        "steps" : [ {
+          "name" : "Launch browser",
+          "time" : {
+            "start" : 1785928760117,
+            "stop" : 1785928761467,
+            "duration" : 1350
+          },
+          "status" : "passed",
+          "steps" : [ ],
+          "attachments" : [ ],
+          "parameters" : [ ],
+          "shouldDisplayMessage" : false,
+          "attachmentsCount" : 0,
+          "hasContent" : false,
+          "stepsCount" : 0
+        } ],
+        "attachments" : [ ],
+        "parameters" : [ ],
+        "shouldDisplayMessage" : false,
+        "attachmentsCount" : 0,
+        "hasContent" : true,
+        "stepsCount" : 1
+      }, {
+        "name" : "Fixture \"context\"",
+        "time" : {
+          "start" : 1785928761469,
+          "stop" : 1785928761505,
+          "duration" : 36
+        },
+        "status" : "passed",
+        "steps" : [ {
+          "name" : "Create context",
+          "time" : {
+            "start" : 1785928761488,
+            "stop" : 1785928761500,
+            "duration" : 12
+          },
+          "status" : "passed",
+          "steps" : [ ],
+          "attachments" : [ ],
+          "parameters" : [ ],
+          "shouldDisplayMessage" : false,
+          "attachmentsCount" : 0,
+          "hasContent" : false,
+          "stepsCount" : 0
+        } ],
+        "attachments" : [ ],
+        "parameters" : [ ],
+        "shouldDisplayMessage" : false,
+        "attachmentsCount" : 0,
+        "hasContent" : true,
+        "stepsCount" : 1
+      }, {
+        "name" : "Fixture \"page\"",
+        "time" : {
+          "start" : 1785928761506,
+          "stop" : 1785928762623,
+          "duration" : 1117
+        },
+        "status" : "passed",
+        "steps" : [ {
+          "name" : "Create page",
+          "time" : {
+            "start" : 1785928761511,
+            "stop" : 1785928762622,
+            "duration" : 1111
+          },
+          "status" : "passed",
+          "steps" : [ ],
+          "attachments" : [ ],
+          "parameters" : [ ],
+          "shouldDisplayMessage" : false,
+          "attachmentsCount" : 0,
+          "hasContent" : false,
+          "stepsCount" : 0
+        } ],
+        "attachments" : [ ],
+        "parameters" : [ ],
+        "shouldDisplayMessage" : false,
+        "attachmentsCount" : 0,
+        "hasContent" : true,
+        "stepsCount" : 1
+      } ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "hasContent" : true,
+      "stepsCount" : 6
+    }, {
+      "name" : "error-context",
+      "time" : {
+        "start" : 1785928772911,
+        "stop" : 1785928772912,
+        "duration" : 1
+      },
+      "status" : "unknown",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "c14ce09720b8e8f4",
+        "name" : "error-context",
+        "source" : "c14ce09720b8e8f4.md",
+        "type" : "text/markdown",
+        "size" : 1419
+      } ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 1,
+      "hasContent" : true,
+      "stepsCount" : 0
+    }, {
+      "name" : "trace",
+      "time" : {
+        "start" : 1785928772919,
+        "stop" : 1785928772919,
+        "duration" : 0
+      },
+      "status" : "unknown",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "345b82ff80ea3a45",
+        "name" : "trace",
+        "source" : "345b82ff80ea3a45.zip",
+        "type" : "application/vnd.allure.playwright-trace",
+        "size" : 5304
+      } ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 1,
+      "hasContent" : true,
+      "stepsCount" : 0
+    }, {
+      "name" : "After Hooks",
+      "time" : {
+        "start" : 1785928771762,
+        "stop" : 1785928771979,
+        "duration" : 217
+      },
+      "status" : "passed",
+      "steps" : [ {
+        "name" : "Fixture \"page\"",
+        "time" : {
+          "start" : 1785928771764,
+          "stop" : 1785928771765,
+          "duration" : 1
+        },
+        "status" : "passed",
+        "steps" : [ ],
+        "attachments" : [ ],
+        "parameters" : [ ],
+        "shouldDisplayMessage" : false,
+        "attachmentsCount" : 0,
+        "hasContent" : false,
+        "stepsCount" : 0
+      }, {
+        "name" : "Fixture \"context\"",
+        "time" : {
+          "start" : 1785928771766,
+          "stop" : 1785928771955,
+          "duration" : 189
+        },
+        "status" : "passed",
+        "steps" : [ {
+          "name" : "Close context",
+          "time" : {
+            "start" : 1785928771934,
+            "stop" : 1785928771955,
+            "duration" : 21
+          },
+          "status" : "passed",
+          "steps" : [ ],
+          "attachments" : [ ],
+          "parameters" : [ ],
+          "shouldDisplayMessage" : false,
+          "attachmentsCount" : 0,
+          "hasContent" : false,
+          "stepsCount" : 0
+        } ],
+        "attachments" : [ ],
+        "parameters" : [ ],
+        "shouldDisplayMessage" : false,
+        "attachmentsCount" : 0,
+        "hasContent" : true,
+        "stepsCount" : 1
+      } ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "hasContent" : true,
+      "stepsCount" : 3
+    } ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : true,
+    "attachmentsCount" : 2,
+    "hasContent" : true,
+    "stepsCount" : 13
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "language",
+    "value" : "javascript"
+  }, {
+    "name" : "framework",
+    "value" : "playwright"
+  }, {
+    "name" : "package",
+    "value" : "playwrightautomationudemy.newTask.spec.js"
+  }, {
+    "name" : "_fallbackTestCaseId",
+    "value" : "e268117ecbf20ee0c3e742f00f20d284"
+  }, {
+    "name" : "titlePath",
+    "value" : " >  > newTask.spec.js"
+  }, {
+    "name" : "host",
+    "value" : "PGMUMITLWIN306"
+  }, {
+    "name" : "thread",
+    "value" : "pid-34508-worker-0"
+  }, {
+    "name" : "suite",
+    "value" : "newTask.spec.js"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : true,
+  "retry" : true,
+  "extra" : {
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "65ab9b99a88843b1.json",
+  "parameterValues" : [ ]
+}

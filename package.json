@@ -1,0 +1,23 @@
+{
+  "name": "playwrightautomationudemy",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "InterviewTask": "npx playwright test InterviewTask.spec.js  --config playwright.config1.js",
+    "Regression": "npx playwright test",
+    "WebTests": "npx playwright test --grep @Web",
+    "APITests": "npx playwright test --grep @API",
+    "browserRunner": "npx playwright test newTask.spec.js --config playwright.config1.js --project= msedge",
+    "cucumberRegression":"npx cucumber-js --tags '@Regression' --retry 1  --exit --format html:cucumber- report.html"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "allure": "^0.0.0",
+    "allure-playwright": "^3.10.2",
+    "exceljs": "^3.4.0",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@cucumber/cucumber": "^13.2.1"
+  }
+}

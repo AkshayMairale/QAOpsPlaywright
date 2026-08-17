@@ -1,0 +1,955 @@
+{
+  "uid" : "ab17fc5a4eb3bca4b216b548c7f9fcbc",
+  "name" : "timeline",
+  "children" : [ {
+    "name" : "PGMUMITLWIN306",
+    "children" : [ {
+      "name" : "pid-34508-worker-0",
+      "children" : [ {
+        "name" : "Client App login",
+        "uid" : "6b55025b5f238e7",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "passed",
+        "time" : {
+          "start" : 1785927480899,
+          "stop" : 1785927492746,
+          "duration" : 11847
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation",
+        "uid" : "451439091db603dd",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "failed",
+        "time" : {
+          "start" : 1785915252964,
+          "stop" : 1785915255147,
+          "duration" : 2183
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation",
+        "uid" : "20e9ef19b7840d29",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "failed",
+        "time" : {
+          "start" : 1785923776496,
+          "stop" : 1785923779799,
+          "duration" : 3303
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation",
+        "uid" : "269c45c8d58d78d8",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "passed",
+        "time" : {
+          "start" : 1785920874531,
+          "stop" : 1785920877725,
+          "duration" : 3194
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Client App login",
+        "uid" : "e363c4c53a3b2ae8",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "passed",
+        "time" : {
+          "start" : 1785927769313,
+          "stop" : 1785927777306,
+          "duration" : 7993
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation 1",
+        "uid" : "604e4f6ab75d9c6e",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "passed",
+        "time" : {
+          "start" : 1785929211381,
+          "stop" : 1785929216337,
+          "duration" : 4956
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation username1:undefined",
+        "uid" : "5d275d6c7dfea194",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "passed",
+        "time" : {
+          "start" : 1785934988409,
+          "stop" : 1785934999770,
+          "duration" : 11361
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation",
+        "uid" : "284cbe250c7b73da",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "failed",
+        "time" : {
+          "start" : 1785921665893,
+          "stop" : 1785921668464,
+          "duration" : 2571
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation",
+        "uid" : "ea2448f6084a03c4",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "failed",
+        "time" : {
+          "start" : 1785914878747,
+          "stop" : 1785914882225,
+          "duration" : 3478
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation $[i]",
+        "uid" : "3065b0ec57d8ba28",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "passed",
+        "time" : {
+          "start" : 1785929255591,
+          "stop" : 1785929260836,
+          "duration" : 5245
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation",
+        "uid" : "58edc73ba2ae719b",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "failed",
+        "time" : {
+          "start" : 1785920802963,
+          "stop" : 1785920805324,
+          "duration" : 2361
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "@API APIOrder Confirmation password1:undefined",
+        "uid" : "e1262b67cd96739c",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "failed",
+        "time" : {
+          "start" : 1785943924648,
+          "stop" : 1785943928146,
+          "duration" : 3498
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation",
+        "uid" : "875f177321c42ed6",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "failed",
+        "time" : {
+          "start" : 1785920737268,
+          "stop" : 1785920738602,
+          "duration" : 1334
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "@API APIOrder Confirmation username1:undefined",
+        "uid" : "d0a56077b1d69c66",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "failed",
+        "time" : {
+          "start" : 1785943873410,
+          "stop" : 1785943879719,
+          "duration" : 6309
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation",
+        "uid" : "ad79389337892c9f",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "failed",
+        "time" : {
+          "start" : 1785915205223,
+          "stop" : 1785915207692,
+          "duration" : 2469
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation",
+        "uid" : "65ab9b99a88843b1",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "failed",
+        "time" : {
+          "start" : 1785928760076,
+          "stop" : 1785928770563,
+          "duration" : 10487
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation",
+        "uid" : "93edd7dd531d5ff",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "failed",
+        "time" : {
+          "start" : 1785928301321,
+          "stop" : 1785928303430,
+          "duration" : 2109
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "@API APIOrder Confirmation username1:undefined",
+        "uid" : "bed5feb8734454b9",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "failed",
+        "time" : {
+          "start" : 1785943914915,
+          "stop" : 1785943918381,
+          "duration" : 3466
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "@API APIOrder Confirmation username1:undefined",
+        "uid" : "d1ed10117dfdf828",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "passed",
+        "time" : {
+          "start" : 1785943950038,
+          "stop" : 1785943957046,
+          "duration" : 7008
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 2,
+        "retriesStatusChange" : true,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation",
+        "uid" : "cc77c7fb154a135b",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "failed",
+        "time" : {
+          "start" : 1785923696981,
+          "stop" : 1785923700885,
+          "duration" : 3904
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation",
+        "uid" : "31b8ce793db90e04",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "failed",
+        "time" : {
+          "start" : 1785920507025,
+          "stop" : 1785920508853,
+          "duration" : 1828
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Client App login",
+        "uid" : "12214aacd1d0224a",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "passed",
+        "time" : {
+          "start" : 1785927898888,
+          "stop" : 1785927906176,
+          "duration" : 7288
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 4,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation",
+        "uid" : "4447e2f24d23bb6",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "failed",
+        "time" : {
+          "start" : 1785920266602,
+          "stop" : 1785920268065,
+          "duration" : 1463
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation",
+        "uid" : "8daeecaa017fe373",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "failed",
+        "time" : {
+          "start" : 1785920436949,
+          "stop" : 1785920438955,
+          "duration" : 2006
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation",
+        "uid" : "1a0dec4b9a5da324",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "failed",
+        "time" : {
+          "start" : 1785921596834,
+          "stop" : 1785921600590,
+          "duration" : 3756
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation",
+        "uid" : "cf0bae691050725d",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "passed",
+        "time" : {
+          "start" : 1785928843492,
+          "stop" : 1785928849338,
+          "duration" : 5846
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 33,
+        "retriesStatusChange" : true,
+        "parameters" : [ ]
+      }, {
+        "name" : "@API APIOrder Confirmation password1:undefined",
+        "uid" : "810c7b4e6bbff622",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "failed",
+        "time" : {
+          "start" : 1785943888567,
+          "stop" : 1785943892562,
+          "duration" : 3995
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation",
+        "uid" : "f3b5427725dd500b",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "failed",
+        "time" : {
+          "start" : 1785915325786,
+          "stop" : 1785915361750,
+          "duration" : 35964
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation",
+        "uid" : "551099c33c437767",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "failed",
+        "time" : {
+          "start" : 1785920176620,
+          "stop" : 1785920179133,
+          "duration" : 2513
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation",
+        "uid" : "bfd0f89ae788ab3f",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "failed",
+        "time" : {
+          "start" : 1785924061483,
+          "stop" : 1785924065650,
+          "duration" : 4167
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation",
+        "uid" : "dffe6d8c793cdaa3",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "broken",
+        "time" : {
+          "start" : 1785928344317,
+          "stop" : 1785928394757,
+          "duration" : 50440
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation",
+        "uid" : "3cf7b5680af23ad",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "passed",
+        "time" : {
+          "start" : 1785915378704,
+          "stop" : 1785915384259,
+          "duration" : 5555
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation",
+        "uid" : "7a697ad00e720ea5",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "failed",
+        "time" : {
+          "start" : 1785920329755,
+          "stop" : 1785920331113,
+          "duration" : 1358
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation",
+        "uid" : "28fae7690523d009",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "failed",
+        "time" : {
+          "start" : 1785920824230,
+          "stop" : 1785920846227,
+          "duration" : 21997
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation",
+        "uid" : "6888a61a90984123",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "failed",
+        "time" : {
+          "start" : 1785924000994,
+          "stop" : 1785924006293,
+          "duration" : 5299
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation",
+        "uid" : "6cb0b1e4ea12e48a",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "passed",
+        "time" : {
+          "start" : 1785922330922,
+          "stop" : 1785922338259,
+          "duration" : 7337
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation",
+        "uid" : "4986a177806b59a1",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "failed",
+        "time" : {
+          "start" : 1785928796569,
+          "stop" : 1785928811676,
+          "duration" : 15107
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation password1:undefined",
+        "uid" : "9d1d1424372e3e5c",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "passed",
+        "time" : {
+          "start" : 1785935002491,
+          "stop" : 1785935005611,
+          "duration" : 3120
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation 2",
+        "uid" : "919bfbe074084e4",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "passed",
+        "time" : {
+          "start" : 1785929218731,
+          "stop" : 1785929222220,
+          "duration" : 3489
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation",
+        "uid" : "e3c4f38c5ca3b277",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "failed",
+        "time" : {
+          "start" : 1785928259439,
+          "stop" : 1785928261543,
+          "duration" : 2104
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation",
+        "uid" : "e362233daae2731",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "failed",
+        "time" : {
+          "start" : 1785928204059,
+          "stop" : 1785928207151,
+          "duration" : 3092
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation",
+        "uid" : "b490cfef70ca0910",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "failed",
+        "time" : {
+          "start" : 1785923620022,
+          "stop" : 1785923623699,
+          "duration" : 3677
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation",
+        "uid" : "5d3d72fea11c860",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "failed",
+        "time" : {
+          "start" : 1785923860319,
+          "stop" : 1785923866646,
+          "duration" : 6327
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "@API APIOrder Confirmation password1:undefined",
+        "uid" : "37930a98b2d1210c",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "passed",
+        "time" : {
+          "start" : 1785943960881,
+          "stop" : 1785943964145,
+          "duration" : 3264
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 2,
+        "retriesStatusChange" : true,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation",
+        "uid" : "ffe6e4ca78075b0f",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "failed",
+        "time" : {
+          "start" : 1785920218689,
+          "stop" : 1785920220494,
+          "duration" : 1805
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Client App login",
+        "uid" : "eddf474ee2bebddc",
+        "parentUid" : "b6aaf863e0de68aa644e79c503e4b3fa",
+        "status" : "passed",
+        "time" : {
+          "start" : 1785927736413,
+          "stop" : 1785927747124,
+          "duration" : 10711
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "b6aaf863e0de68aa644e79c503e4b3fa"
+    }, {
+      "name" : "pid-23896-worker-0",
+      "children" : [ {
+        "name" : "@Web Multiple Tabs handling",
+        "uid" : "59a11d681f993780",
+        "parentUid" : "45eecdf5592ef4e492da1ace77aad911",
+        "status" : "passed",
+        "time" : {
+          "start" : 1785856943355,
+          "stop" : 1785856954721,
+          "duration" : 11366
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "@Web Multiple Tabs Handling",
+        "uid" : "bbe7b544ecaa5011",
+        "parentUid" : "45eecdf5592ef4e492da1ace77aad911",
+        "status" : "passed",
+        "time" : {
+          "start" : 1785856923538,
+          "stop" : 1785856939797,
+          "duration" : 16259
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "45eecdf5592ef4e492da1ace77aad911"
+    }, {
+      "name" : "pid-25496-worker-0",
+      "children" : [ {
+        "name" : "Order Confirmation",
+        "uid" : "8840df01245bb0c3",
+        "parentUid" : "76bde6e536d370a08709fd2a14266cd9",
+        "status" : "passed",
+        "time" : {
+          "start" : 1785924917768,
+          "stop" : 1785924922245,
+          "duration" : 4477
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "76bde6e536d370a08709fd2a14266cd9"
+    }, {
+      "name" : "pid-33560-worker-0",
+      "children" : [ {
+        "name" : "Client App login",
+        "uid" : "a37f8074acfb20ba",
+        "parentUid" : "4dae9d524649b05c40a001daa7700170",
+        "status" : "passed",
+        "time" : {
+          "start" : 1785927621851,
+          "stop" : 1785928308413,
+          "duration" : 686562
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "4dae9d524649b05c40a001daa7700170"
+    }, {
+      "name" : "pid-33748-worker-0",
+      "children" : [ {
+        "name" : "@Web Multiple Tabs Handling",
+        "uid" : "bb03e28d881eb3b3",
+        "parentUid" : "5c23de3530972e0f1eed6e484bca12f3",
+        "status" : "passed",
+        "time" : {
+          "start" : 1785857570650,
+          "stop" : 1785857588959,
+          "duration" : 18309
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 1,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "@Web Multiple Tabs handling",
+        "uid" : "ba7f0051be07bd3a",
+        "parentUid" : "5c23de3530972e0f1eed6e484bca12f3",
+        "status" : "passed",
+        "time" : {
+          "start" : 1785857593115,
+          "stop" : 1785857605291,
+          "duration" : 12176
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 1,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "5c23de3530972e0f1eed6e484bca12f3"
+    }, {
+      "name" : "pid-17580-worker-0",
+      "children" : [ {
+        "name" : "Order Confirmation",
+        "uid" : "879009a044184b6e",
+        "parentUid" : "e505bd78c583068139137fc108e52b06",
+        "status" : "failed",
+        "time" : {
+          "start" : 1785924370714,
+          "stop" : 1785924374637,
+          "duration" : 3923
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "e505bd78c583068139137fc108e52b06"
+    }, {
+      "name" : "pid-4608-worker-0",
+      "children" : [ {
+        "name" : "Order Confirmation",
+        "uid" : "cba8120056998738",
+        "parentUid" : "bdb2c693afecf02ff6b9193358523d63",
+        "status" : "failed",
+        "time" : {
+          "start" : 1785924789448,
+          "stop" : 1785924794207,
+          "duration" : 4759
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "bdb2c693afecf02ff6b9193358523d63"
+    } ],
+    "uid" : "8dfbfcabcd0a635da5b2b9a45979e041"
+  } ]
+}

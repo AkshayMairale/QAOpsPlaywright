@@ -1,0 +1,89 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: newTask.spec.js >> Order Confirmation
+- Location: tests\newTask.spec.js:6:1
+
+# Error details
+
+```
+TypeError: Cannot read properties of undefined (reading 'locator')
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - generic [ref=e7]:
+          - button "Open Menu" [ref=e8] [cursor=pointer]
+          - img "Open Menu" [ref=e9]
+        - generic [ref=e11]: Swag Labs
+        - generic [ref=e14]: "1"
+      - generic [ref=e16]: Your Cart
+    - generic [ref=e18]:
+      - generic [ref=e19]:
+        - generic [ref=e20]: QTY
+        - generic [ref=e21]: Description
+        - generic [ref=e22]:
+          - generic [ref=e23]: "1"
+          - generic [ref=e24]:
+            - link "Sauce Labs Onesie" [ref=e25] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e26]: Sauce Labs Onesie
+            - generic [ref=e27]: Rib snap infant onesie for the junior automation engineer in development. Reinforced 3-snap bottom closure, two-needle hemmed sleeved and bottom won't unravel.
+            - generic [ref=e28]:
+              - generic [ref=e29]: $7.99
+              - button "Remove" [ref=e30] [cursor=pointer]
+      - generic [ref=e31]:
+        - button "Go back Continue Shopping" [ref=e32] [cursor=pointer]:
+          - img "Go back" [ref=e33]
+          - text: Continue Shopping
+        - button "Checkout" [ref=e34] [cursor=pointer]
+  - contentinfo [ref=e35]:
+    - list [ref=e36]:
+      - listitem [ref=e37]:
+        - link "Twitter" [ref=e38] [cursor=pointer]:
+          - /url: https://twitter.com/saucelabs
+      - listitem [ref=e39]:
+        - link "Facebook" [ref=e40] [cursor=pointer]:
+          - /url: https://www.facebook.com/saucelabs
+      - listitem [ref=e41]:
+        - link "LinkedIn" [ref=e42] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/sauce-labs/
+    - generic [ref=e43]: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy
+```
+
+# Test source
+
+```ts
+  1  | class newTask3{
+  2  | constructor(page){
+> 3  | this.checkoutID=page.locator('//*[@id="checkout"]');
+     |                      ^ TypeError: Cannot read properties of undefined (reading 'locator')
+  4  | this.firstName=page.locator('//*[@id="checkout"]');
+  5  | this.LastName=page.locator('//*[@id="last-name"]');
+  6  | this.postalCode=page.locator('//*[@id="postal-code"]');
+  7  | this.continue=page.locator('//*[@id="continue"]');
+  8  | this.finish=page.locator('//*[@id="finish"]');
+  9  | }
+  10 | 
+  11 | async checkout(){
+  12 |     await this.checkoutID.click();
+  13 |     await this.firstName.fill("Test");
+  14 |     await this.LastName.fill("User");
+  15 |     await this.postalCode.fill("400083");
+  16 |     await this.continue.click();
+  17 |     await this.finish.click();
+  18 | 
+  19 | }
+  20 | }
+  21 | module.exports={newTask3};
+```

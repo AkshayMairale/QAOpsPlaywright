@@ -1,0 +1,208 @@
+{
+  "uid" : "83edc06c07f9ae9e47eb6dd1b683e4e2",
+  "name" : "packages",
+  "children" : [ {
+    "name" : "playwrightautomationudemy",
+    "children" : [ {
+      "name" : "multipleTestRunInMultipleWorkers.spec.js",
+      "children" : [ {
+        "name" : "@Web Multiple Tabs Handling",
+        "uid" : "bb03e28d881eb3b3",
+        "parentUid" : "9faf1a31944a574d310a94ababf8cc27",
+        "status" : "passed",
+        "time" : {
+          "start" : 1785857570650,
+          "stop" : 1785857588959,
+          "duration" : 18309
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 1,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "@Web Multiple Tabs handling",
+        "uid" : "ba7f0051be07bd3a",
+        "parentUid" : "9faf1a31944a574d310a94ababf8cc27",
+        "status" : "passed",
+        "time" : {
+          "start" : 1785857593115,
+          "stop" : 1785857605291,
+          "duration" : 12176
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 1,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "multipleTestRunInMultipleWorkers.spec.js"
+    }, {
+      "name" : "AAMMNN.spec.js",
+      "children" : [ {
+        "name" : "Client App login",
+        "uid" : "12214aacd1d0224a",
+        "parentUid" : "f6541b83c5f034cc6d68a11062ce2a22",
+        "status" : "passed",
+        "time" : {
+          "start" : 1785927898888,
+          "stop" : 1785927906176,
+          "duration" : 7288
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 4,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "AAMMNN.spec.js"
+    }, {
+      "name" : "newTask.spec.js",
+      "children" : [ {
+        "name" : "Order Confirmation",
+        "uid" : "cf0bae691050725d",
+        "parentUid" : "64bff70332abe6761205260f8ed0b9a8",
+        "status" : "passed",
+        "time" : {
+          "start" : 1785928843492,
+          "stop" : 1785928849338,
+          "duration" : 5846
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 33,
+        "retriesStatusChange" : true,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation 1",
+        "uid" : "604e4f6ab75d9c6e",
+        "parentUid" : "64bff70332abe6761205260f8ed0b9a8",
+        "status" : "passed",
+        "time" : {
+          "start" : 1785929211381,
+          "stop" : 1785929216337,
+          "duration" : 4956
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation 2",
+        "uid" : "919bfbe074084e4",
+        "parentUid" : "64bff70332abe6761205260f8ed0b9a8",
+        "status" : "passed",
+        "time" : {
+          "start" : 1785929218731,
+          "stop" : 1785929222220,
+          "duration" : 3489
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation $[i]",
+        "uid" : "3065b0ec57d8ba28",
+        "parentUid" : "64bff70332abe6761205260f8ed0b9a8",
+        "status" : "passed",
+        "time" : {
+          "start" : 1785929255591,
+          "stop" : 1785929260836,
+          "duration" : 5245
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation username1:undefined",
+        "uid" : "5d275d6c7dfea194",
+        "parentUid" : "64bff70332abe6761205260f8ed0b9a8",
+        "status" : "passed",
+        "time" : {
+          "start" : 1785934988409,
+          "stop" : 1785934999770,
+          "duration" : 11361
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "Order Confirmation password1:undefined",
+        "uid" : "9d1d1424372e3e5c",
+        "parentUid" : "64bff70332abe6761205260f8ed0b9a8",
+        "status" : "passed",
+        "time" : {
+          "start" : 1785935002491,
+          "stop" : 1785935005611,
+          "duration" : 3120
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "@API APIOrder Confirmation username1:undefined",
+        "uid" : "d1ed10117dfdf828",
+        "parentUid" : "64bff70332abe6761205260f8ed0b9a8",
+        "status" : "passed",
+        "time" : {
+          "start" : 1785943950038,
+          "stop" : 1785943957046,
+          "duration" : 7008
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 2,
+        "retriesStatusChange" : true,
+        "parameters" : [ ]
+      }, {
+        "name" : "@API APIOrder Confirmation password1:undefined",
+        "uid" : "37930a98b2d1210c",
+        "parentUid" : "64bff70332abe6761205260f8ed0b9a8",
+        "status" : "passed",
+        "time" : {
+          "start" : 1785943960881,
+          "stop" : 1785943964145,
+          "duration" : 3264
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 2,
+        "retriesStatusChange" : true,
+        "parameters" : [ ]
+      } ],
+      "uid" : "newTask.spec.js"
+    } ],
+    "uid" : "2691dd10907a6e9479e9239376e4cb84"
+  } ]
+}
